@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="fr" data-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Code Researcher - Chercher des fonctions multi-langages</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <div class="header-top">
+                <h1>🔍 Code Researcher</h1>
+                <button id="darkModeBtn" class="dark-mode-btn">🌙 Sombre</button>
+            </div>
+            <p>Cherchez des fonctions et concepts dans plusieurs langages de programmation</p>
+        </header>
+
+        <div class="main-wrapper">
+            <main>
+                <div class="search-section">
+                    <div class="search-bar-container">
+                        <input 
+                            type="text" 
+                            id="searchInput" 
+                            class="search-bar" 
+                            placeholder="Cherchez: 'bool', 'function', 'variable', etc..."
+                            autocomplete="off"
+                        >
+                        <button id="clearBtn" class="clear-btn" title="Effacer la recherche">✕</button>
+                    </div>
+
+                    <div class="filters">
+                        <div class="filter-group">
+                            <label for="languageFilter">Filtrer par langage:</label>
+                            <select id="languageFilter">
+                                <option value="">Tous les langages</option>
+                                <option value="Python">Python</option>
+                                <option value="JavaScript">JavaScript</option>
+                                <option value="C++">C++</option>
+                                <option value="C#">C#</option>
+                                <option value="C">C</option>
+                                <option value="Lua">Lua</option>
+                                <option value="F#">F#</option>
+                            </select>
+                        </div>
+
+                        <div class="filter-group">
+                            <label for="categoryFilter">Filtrer par catégorie:</label>
+                            <select id="categoryFilter">
+                                <option value="">Toutes les catégories</option>
+                                <option value="Variables">Variables</option>
+                                <option value="Fonctions">Fonctions</option>
+                                <option value="Types">Types</option>
+                                <option value="Boucles">Boucles</option>
+                                <option value="Conditions">Conditions</option>
+                                <option value="Structures">Structures</option>
+                            </select>
+                        </div>
+
+                        <button id="sortBtn" class="sort-btn">Trier: A-Z ↓</button>
+                    </div>
+                </div>
+
+                <div class="results-info">
+                    <span id="resultCount">0 résultats</span>
+                </div>
+
+                <div id="results" class="results-container">
+                    <div class="empty-state">
+                        <p>Entrez un terme de recherche pour commencer</p>
+                    </div>
+                </div>
+            </main>
+
+            <aside class="glossary-sidebar">
+                <div class="glossary-header">
+                    <h2>📚 Glossaire</h2>
+                    <p>Cliquez pour rechercher</p>
+                </div>
+                <div id="glossaryContent" class="glossary-content">
+                    <p class="glossary-loading">Chargement...</p>
+                </div>
+            </aside>
+        </div>
+
+        <footer>
+            <p>💡 Conseil: Tu peux modifier la base de données JSON pour ajouter de nouvelles entrées!</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

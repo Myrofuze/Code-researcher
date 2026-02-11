@@ -1,0 +1,2074 @@
+{
+  "functions": [
+    {
+      "id": 1,
+      "name": "bool",
+      "language": "C++",
+      "category": "Types",
+      "description": "Type de données booléen (vrai/faux)",
+      "syntax": "bool variable = true;",
+      "example": "bool isValid = true;"
+    },
+    {
+      "id": 2,
+      "name": "bool",
+      "language": "C",
+      "category": "Types",
+      "description": "Type booléen (nécessite stdbool.h)",
+      "syntax": "bool variable = true;",
+      "example": "#include <stdbool.h>\nbool isValid = true;"
+    },
+    {
+      "id": 3,
+      "name": "bool",
+      "language": "C#",
+      "category": "Types",
+      "description": "Type de données booléen",
+      "syntax": "bool variable = true;",
+      "example": "bool isValid = true;"
+    },
+    {
+      "id": 4,
+      "name": "bool",
+      "language": "Python",
+      "category": "Types",
+      "description": "Type booléen Python (True/False)",
+      "syntax": "variable = True",
+      "example": "is_valid = True"
+    },
+    {
+      "id": 5,
+      "name": "boolean",
+      "language": "JavaScript",
+      "category": "Types",
+      "description": "Type primitif booléen",
+      "syntax": "let variable = true;",
+      "example": "let isValid = true;"
+    },
+    {
+      "id": 51,
+      "name": "map",
+      "language": "Python",
+      "category": "Fonctions",
+      "description": "Appliquer une fonction à chaque élément d'une liste",
+      "syntax": "map(function, iterable)",
+      "example": "list(map(str.upper, ['a', 'b', 'c']))"
+    },
+    {
+      "id": 52,
+      "name": "filter",
+      "language": "Python",
+      "category": "Fonctions",
+      "description": "Filtrer les éléments d'une liste selon une condition",
+      "syntax": "filter(function, iterable)",
+      "example": "list(filter(lambda x: x > 5, [1,3,5,7,9]))"
+    },
+    {
+      "id": 53,
+      "name": "len",
+      "language": "Python",
+      "category": "Fonctions",
+      "description": "Retourner la longueur d'une séquence",
+      "syntax": "len(sequence)",
+      "example": "len([1, 2, 3, 4, 5])  # 5"
+    },
+    {
+      "id": 54,
+      "name": "range",
+      "language": "Python",
+      "category": "Fonctions",
+      "description": "Générer une séquence de nombres",
+      "syntax": "range(start, stop, step)",
+      "example": "for i in range(0, 10, 2):\n    print(i)"
+    },
+    {
+      "id": 55,
+      "name": "enumerate",
+      "language": "Python",
+      "category": "Fonctions",
+      "description": "Obtenir l'index et la valeur en boucle",
+      "syntax": "enumerate(iterable, start=0)",
+      "example": "for i, val in enumerate(['a', 'b', 'c']):\n    print(i, val)"
+    },
+    {
+      "id": 56,
+      "name": "zip",
+      "language": "Python",
+      "category": "Fonctions",
+      "description": "Combiner plusieurs listes",
+      "syntax": "zip(iterable1, iterable2, ...)",
+      "example": "list(zip([1,2,3], ['a','b','c']))"
+    },
+    {
+      "id": 57,
+      "name": "sorted",
+      "language": "Python",
+      "category": "Fonctions",
+      "description": "Trier une liste",
+      "syntax": "sorted(iterable, key=None, reverse=False)",
+      "example": "sorted([3,1,4,1,5,9,2,6])"
+    },
+    {
+      "id": 58,
+      "name": "sum",
+      "language": "Python",
+      "category": "Fonctions",
+      "description": "Somme des éléments",
+      "syntax": "sum(iterable, start=0)",
+      "example": "sum([1, 2, 3, 4, 5])  # 15"
+    },
+    {
+      "id": 59,
+      "name": "max",
+      "language": "Python",
+      "category": "Fonctions",
+      "description": "Retourner la valeur maximale",
+      "syntax": "max(iterable)",
+      "example": "max([3, 7, 2, 9, 1])  # 9"
+    },
+    {
+      "id": 60,
+      "name": "min",
+      "language": "Python",
+      "category": "Fonctions",
+      "description": "Retourner la valeur minimale",
+      "syntax": "min(iterable)",
+      "example": "min([3, 7, 2, 9, 1])  # 1"
+    },
+    {
+      "id": 61,
+      "name": "abs",
+      "language": "Python",
+      "category": "Fonctions",
+      "description": "Valeur absolue",
+      "syntax": "abs(number)",
+      "example": "abs(-42)  # 42"
+    },
+    {
+      "id": 62,
+      "name": "round",
+      "language": "Python",
+      "category": "Fonctions",
+      "description": "Arrondir un nombre",
+      "syntax": "round(number, ndigits)",
+      "example": "round(3.14159, 2)  # 3.14"
+    },
+    {
+      "id": 63,
+      "name": "isinstance",
+      "language": "Python",
+      "category": "Fonctions",
+      "description": "Vérifier si un objet est d'un type",
+      "syntax": "isinstance(object, classinfo)",
+      "example": "isinstance(42, int)  # True"
+    },
+    {
+      "id": 64,
+      "name": "type",
+      "language": "Python",
+      "category": "Fonctions",
+      "description": "Retourner le type d'un objet",
+      "syntax": "type(object)",
+      "example": "type(42)  # <class 'int'>"
+    },
+    {
+      "id": 65,
+      "name": "str",
+      "language": "Python",
+      "category": "Fonctions",
+      "description": "Convertir en chaîne de caractères",
+      "syntax": "str(object)",
+      "example": "str(42)  # '42'"
+    },
+    {
+      "id": 66,
+      "name": "int",
+      "language": "Python",
+      "category": "Fonctions",
+      "description": "Convertir en entier",
+      "syntax": "int(x, base=10)",
+      "example": "int('42')  # 42"
+    },
+    {
+      "id": 67,
+      "name": "float",
+      "language": "Python",
+      "category": "Fonctions",
+      "description": "Convertir en nombre flottant",
+      "syntax": "float(x)",
+      "example": "float('3.14')  # 3.14"
+    },
+    {
+      "id": 68,
+      "name": "list",
+      "language": "Python",
+      "category": "Fonctions",
+      "description": "Créer une liste",
+      "syntax": "list(iterable)",
+      "example": "list('abc')  # ['a', 'b', 'c']"
+    },
+    {
+      "id": 69,
+      "name": "dict",
+      "language": "Python",
+      "category": "Fonctions",
+      "description": "Créer un dictionnaire",
+      "syntax": "dict(mapping)",
+      "example": "dict(a=1, b=2, c=3)"
+    },
+    {
+      "id": 70,
+      "name": "set",
+      "language": "Python",
+      "category": "Fonctions",
+      "description": "Créer un ensemble",
+      "syntax": "set(iterable)",
+      "example": "set([1, 2, 2, 3])  # {1, 2, 3}"
+    },
+    {
+      "id": 71,
+      "name": "tuple",
+      "language": "Python",
+      "category": "Fonctions",
+      "description": "Créer un tuple",
+      "syntax": "tuple(iterable)",
+      "example": "tuple([1, 2, 3])  # (1, 2, 3)"
+    },
+    {
+      "id": 72,
+      "name": "open",
+      "language": "Python",
+      "category": "Fonctions",
+      "description": "Ouvrir un fichier",
+      "syntax": "open(filename, mode='r')",
+      "example": "with open('file.txt', 'r') as f:\n    content = f.read()"
+    },
+    {
+      "id": 73,
+      "name": "input",
+      "language": "Python",
+      "category": "Fonctions",
+      "description": "Lire une entrée utilisateur",
+      "syntax": "input(prompt)",
+      "example": "name = input('Quel est votre nom? ')"
+    },
+    {
+      "id": 74,
+      "name": "split",
+      "language": "Python",
+      "category": "Fonctions",
+      "description": "Diviser une chaîne",
+      "syntax": "str.split(sep, maxsplit)",
+      "example": "'a,b,c'.split(',')  # ['a', 'b', 'c']"
+    },
+    {
+      "id": 75,
+      "name": "join",
+      "language": "Python",
+      "category": "Fonctions",
+      "description": "Joindre des éléments",
+      "syntax": "sep.join(iterable)",
+      "example": "','.join(['a', 'b', 'c'])  # 'a,b,c'"
+    },
+    {
+      "id": 76,
+      "name": "replace",
+      "language": "Python",
+      "category": "Fonctions",
+      "description": "Remplacer dans une chaîne",
+      "syntax": "str.replace(old, new, count)",
+      "example": "'hello world'.replace('world', 'Python')"
+    },
+    {
+      "id": 77,
+      "name": "find",
+      "language": "Python",
+      "category": "Fonctions",
+      "description": "Trouver une sous-chaîne",
+      "syntax": "str.find(sub, start, end)",
+      "example": "'hello'.find('l')  # 2"
+    },
+    {
+      "id": 78,
+      "name": "import",
+      "language": "Python",
+      "category": "Structures",
+      "description": "Importer un module",
+      "syntax": "import module_name",
+      "example": "import math\nimport os, sys"
+    },
+    {
+      "id": 79,
+      "name": "from import",
+      "language": "Python",
+      "category": "Structures",
+      "description": "Importer depuis un module",
+      "syntax": "from module import name",
+      "example": "from math import pi, sqrt"
+    },
+    {
+      "id": 80,
+      "name": "try except",
+      "language": "Python",
+      "category": "Conditions",
+      "description": "Gestion des exceptions",
+      "syntax": "try:\n    # code\nexcept Exception:\n    # gestion",
+      "example": "try:\n    x = 1 / 0\nexcept ZeroDivisionError:\n    print('Division par zéro')"
+    },
+    {
+      "id": 81,
+      "name": "finally",
+      "language": "Python",
+      "category": "Conditions",
+      "description": "Bloc exécuté après try-except",
+      "syntax": "finally:\n    # code",
+      "example": "try:\n    f = open('file.txt')\nfinally:\n    f.close()"
+    },
+    {
+      "id": 82,
+      "name": "with",
+      "language": "Python",
+      "category": "Structures",
+      "description": "Gestionnaire de contexte",
+      "syntax": "with expression as variable:\n    # code",
+      "example": "with open('file.txt') as f:\n    content = f.read()"
+    },
+    {
+      "id": 83,
+      "name": "yield",
+      "language": "Python",
+      "category": "Fonctions",
+      "description": "Créer un générateur",
+      "syntax": "yield value",
+      "example": "def gen():\n    yield 1\n    yield 2"
+    },
+    {
+      "id": 84,
+      "name": "assert",
+      "language": "Python",
+      "category": "Conditions",
+      "description": "Vérifier une condition",
+      "syntax": "assert condition, message",
+      "example": "assert x > 0, 'x doit être positif'"
+    },
+    {
+      "id": 85,
+      "name": "del",
+      "language": "Python",
+      "category": "Fonctions",
+      "description": "Supprimer une variable",
+      "syntax": "del variable",
+      "example": "del x\ndel my_list[0]"
+    },
+    {
+      "id": 86,
+      "name": "global",
+      "language": "Python",
+      "category": "Structures",
+      "description": "Déclarer une variable globale",
+      "syntax": "global variable",
+      "example": "global x\nx = 10"
+    },
+    {
+      "id": 87,
+      "name": "nonlocal",
+      "language": "Python",
+      "category": "Structures",
+      "description": "Variable de portée englobante",
+      "syntax": "nonlocal variable",
+      "example": "def outer():\n    x = 10\n    def inner():\n        nonlocal x"
+    },
+    {
+      "id": 88,
+      "name": "Array.map",
+      "language": "JavaScript",
+      "category": "Fonctions",
+      "description": "Transformer chaque élément",
+      "syntax": "arr.map((element, index, array) => {})",
+      "example": "[1, 2, 3].map(x => x * 2)  // [2, 4, 6]"
+    },
+    {
+      "id": 89,
+      "name": "Array.filter",
+      "language": "JavaScript",
+      "category": "Fonctions",
+      "description": "Filtrer les éléments",
+      "syntax": "arr.filter((element) => condition)",
+      "example": "[1,2,3,4,5].filter(x => x > 2)  // [3,4,5]"
+    },
+    {
+      "id": 90,
+      "name": "Array.reduce",
+      "language": "JavaScript",
+      "category": "Fonctions",
+      "description": "Réduire à une seule valeur",
+      "syntax": "arr.reduce((acc, current) => {}, initial)",
+      "example": "[1,2,3,4].reduce((a,b) => a+b, 0)  // 10"
+    },
+    {
+      "id": 91,
+      "name": "Array.forEach",
+      "language": "JavaScript",
+      "category": "Boucles",
+      "description": "Itérer sur chaque élément",
+      "syntax": "arr.forEach((element, index) => {})",
+      "example": "[1, 2, 3].forEach((x, i) => console.log(i, x));"
+    },
+    {
+      "id": 92,
+      "name": "Array.find",
+      "language": "JavaScript",
+      "category": "Fonctions",
+      "description": "Trouver le premier élément",
+      "syntax": "arr.find((element) => condition)",
+      "example": "[1,2,3,4].find(x => x > 2)  // 3"
+    },
+    {
+      "id": 93,
+      "name": "Array.includes",
+      "language": "JavaScript",
+      "category": "Fonctions",
+      "description": "Vérifier si élément existe",
+      "syntax": "arr.includes(element)",
+      "example": "[1, 2, 3].includes(2)  // true"
+    },
+    {
+      "id": 94,
+      "name": "Array.push",
+      "language": "JavaScript",
+      "category": "Fonctions",
+      "description": "Ajouter un élément",
+      "syntax": "arr.push(element)",
+      "example": "let arr = [1, 2];\narr.push(3);  // [1, 2, 3]"
+    },
+    {
+      "id": 95,
+      "name": "Array.pop",
+      "language": "JavaScript",
+      "category": "Fonctions",
+      "description": "Retirer le dernier élément",
+      "syntax": "arr.pop()",
+      "example": "let arr = [1, 2, 3];\narr.pop();  // [1, 2]"
+    },
+    {
+      "id": 96,
+      "name": "Array.slice",
+      "language": "JavaScript",
+      "category": "Fonctions",
+      "description": "Extraire une partie du tableau",
+      "syntax": "arr.slice(start, end)",
+      "example": "[1,2,3,4,5].slice(1, 4)  // [2,3,4]"
+    },
+    {
+      "id": 97,
+      "name": "Array.splice",
+      "language": "JavaScript",
+      "category": "Fonctions",
+      "description": "Modifier le tableau",
+      "syntax": "arr.splice(start, deleteCount, item1, ...)",
+      "example": "let arr = [1,2,3,4];\narr.splice(1, 2);  // [1, 4]"
+    },
+    {
+      "id": 98,
+      "name": "Array.join",
+      "language": "JavaScript",
+      "category": "Fonctions",
+      "description": "Joindre en chaîne",
+      "syntax": "arr.join(separator)",
+      "example": "['a', 'b', 'c'].join('-')  // 'a-b-c'"
+    },
+    {
+      "id": 99,
+      "name": "String.split",
+      "language": "JavaScript",
+      "category": "Fonctions",
+      "description": "Diviser une chaîne",
+      "syntax": "str.split(separator)",
+      "example": "'hello world'.split(' ')  // ['hello', 'world']"
+    },
+    {
+      "id": 100,
+      "name": "String.substr",
+      "language": "JavaScript",
+      "category": "Fonctions",
+      "description": "Extraire une sous-chaîne",
+      "syntax": "str.substr(start, length)",
+      "example": "'hello'.substr(1, 3)  // 'ell'"
+    },
+    {
+      "id": 101,
+      "name": "String.includes",
+      "language": "JavaScript",
+      "category": "Fonctions",
+      "description": "Vérifier si contient",
+      "syntax": "str.includes(searchString)",
+      "example": "'hello'.includes('ell')  // true"
+    },
+    {
+      "id": 102,
+      "name": "String.toUpperCase",
+      "language": "JavaScript",
+      "category": "Fonctions",
+      "description": "Convertir en majuscules",
+      "syntax": "str.toUpperCase()",
+      "example": "'hello'.toUpperCase()  // 'HELLO'"
+    },
+    {
+      "id": 103,
+      "name": "String.toLowerCase",
+      "language": "JavaScript",
+      "category": "Fonctions",
+      "description": "Convertir en minuscules",
+      "syntax": "str.toLowerCase()",
+      "example": "'HELLO'.toLowerCase()  // 'hello'"
+    },
+    {
+      "id": 104,
+      "name": "String.trim",
+      "language": "JavaScript",
+      "category": "Fonctions",
+      "description": "Supprimer les espaces",
+      "syntax": "str.trim()",
+      "example": "'  hello  '.trim()  // 'hello'"
+    },
+    {
+      "id": 105,
+      "name": "String.replace",
+      "language": "JavaScript",
+      "category": "Fonctions",
+      "description": "Remplacer du texte",
+      "syntax": "str.replace(regexp, replacement)",
+      "example": "'hello'.replace('l', 'x')  // 'hexlo'"
+    },
+    {
+      "id": 106,
+      "name": "Object.keys",
+      "language": "JavaScript",
+      "category": "Fonctions",
+      "description": "Retourner les clés",
+      "syntax": "Object.keys(object)",
+      "example": "Object.keys({a:1, b:2})  // ['a', 'b']"
+    },
+    {
+      "id": 107,
+      "name": "Object.values",
+      "language": "JavaScript",
+      "category": "Fonctions",
+      "description": "Retourner les valeurs",
+      "syntax": "Object.values(object)",
+      "example": "Object.values({a:1, b:2})  // [1, 2]"
+    },
+    {
+      "id": 108,
+      "name": "Object.entries",
+      "language": "JavaScript",
+      "category": "Fonctions",
+      "description": "Retourner les paires clé-valeur",
+      "syntax": "Object.entries(object)",
+      "example": "Object.entries({a:1, b:2})  // [['a',1], ['b',2]]"
+    },
+    {
+      "id": 109,
+      "name": "JSON.stringify",
+      "language": "JavaScript",
+      "category": "Fonctions",
+      "description": "Convertir en JSON",
+      "syntax": "JSON.stringify(value)",
+      "example": "JSON.stringify({a:1, b:2})  // '{\"a\":1,\"b\":2}'"
+    },
+    {
+      "id": 110,
+      "name": "JSON.parse",
+      "language": "JavaScript",
+      "category": "Fonctions",
+      "description": "Parser du JSON",
+      "syntax": "JSON.parse(text)",
+      "example": "JSON.parse('{\"a\":1}')  // {a:1}"
+    },
+    {
+      "id": 111,
+      "name": "typeof",
+      "language": "JavaScript",
+      "category": "Fonctions",
+      "description": "Retourner le type",
+      "syntax": "typeof variable",
+      "example": "typeof 42  // 'number'\ntypeof 'hello'  // 'string'"
+    },
+    {
+      "id": 112,
+      "name": "instanceof",
+      "language": "JavaScript",
+      "category": "Fonctions",
+      "description": "Vérifier le type",
+      "syntax": "object instanceof ClassName",
+      "example": "[] instanceof Array  // true"
+    },
+    {
+      "id": 113,
+      "name": "Number",
+      "language": "JavaScript",
+      "category": "Fonctions",
+      "description": "Convertir en nombre",
+      "syntax": "Number(value)",
+      "example": "Number('42')  // 42"
+    },
+    {
+      "id": 114,
+      "name": "parseInt",
+      "language": "JavaScript",
+      "category": "Fonctions",
+      "description": "Convertir en entier",
+      "syntax": "parseInt(string, radix)",
+      "example": "parseInt('42')  // 42"
+    },
+    {
+      "id": 115,
+      "name": "parseFloat",
+      "language": "JavaScript",
+      "category": "Fonctions",
+      "description": "Convertir en flottant",
+      "syntax": "parseFloat(string)",
+      "example": "parseFloat('3.14')  // 3.14"
+    },
+    {
+      "id": 116,
+      "name": "isNaN",
+      "language": "JavaScript",
+      "category": "Fonctions",
+      "description": "Vérifier si NaN",
+      "syntax": "isNaN(value)",
+      "example": "isNaN(NaN)  // true\nisNaN(42)  // false"
+    },
+    {
+      "id": 117,
+      "name": "Math.floor",
+      "language": "JavaScript",
+      "category": "Fonctions",
+      "description": "Arrondir vers le bas",
+      "syntax": "Math.floor(number)",
+      "example": "Math.floor(4.9)  // 4"
+    },
+    {
+      "id": 118,
+      "name": "Math.ceil",
+      "language": "JavaScript",
+      "category": "Fonctions",
+      "description": "Arrondir vers le haut",
+      "syntax": "Math.ceil(number)",
+      "example": "Math.ceil(4.1)  // 5"
+    },
+    {
+      "id": 119,
+      "name": "Math.round",
+      "language": "JavaScript",
+      "category": "Fonctions",
+      "description": "Arrondir",
+      "syntax": "Math.round(number)",
+      "example": "Math.round(4.5)  // 5"
+    },
+    {
+      "id": 120,
+      "name": "Math.abs",
+      "language": "JavaScript",
+      "category": "Fonctions",
+      "description": "Valeur absolue",
+      "syntax": "Math.abs(number)",
+      "example": "Math.abs(-42)  // 42"
+    },
+    {
+      "id": 121,
+      "name": "Math.max",
+      "language": "JavaScript",
+      "category": "Fonctions",
+      "description": "Maximum de valeurs",
+      "syntax": "Math.max(val1, val2, ...)",
+      "example": "Math.max(3, 7, 2)  // 7"
+    },
+    {
+      "id": 122,
+      "name": "Math.min",
+      "language": "JavaScript",
+      "category": "Fonctions",
+      "description": "Minimum de valeurs",
+      "syntax": "Math.min(val1, val2, ...)",
+      "example": "Math.min(3, 7, 2)  // 2"
+    },
+    {
+      "id": 123,
+      "name": "Math.random",
+      "language": "JavaScript",
+      "category": "Fonctions",
+      "description": "Nombre aléatoire 0-1",
+      "syntax": "Math.random()",
+      "example": "Math.random()  // 0.123456789"
+    },
+    {
+      "id": 124,
+      "name": "Math.pow",
+      "language": "JavaScript",
+      "category": "Fonctions",
+      "description": "Puissance",
+      "syntax": "Math.pow(base, exponent)",
+      "example": "Math.pow(2, 3)  // 8"
+    },
+    {
+      "id": 125,
+      "name": "Math.sqrt",
+      "language": "JavaScript",
+      "category": "Fonctions",
+      "description": "Racine carrée",
+      "syntax": "Math.sqrt(number)",
+      "example": "Math.sqrt(16)  // 4"
+    },
+    {
+      "id": 126,
+      "name": "setTimeout",
+      "language": "JavaScript",
+      "category": "Fonctions",
+      "description": "Exécuter après délai",
+      "syntax": "setTimeout(callback, delay)",
+      "example": "setTimeout(() => console.log('Hi'), 1000);"
+    },
+    {
+      "id": 127,
+      "name": "setInterval",
+      "language": "JavaScript",
+      "category": "Fonctions",
+      "description": "Exécuter répétitivement",
+      "syntax": "setInterval(callback, interval)",
+      "example": "setInterval(() => console.log('Hi'), 1000);"
+    },
+    {
+      "id": 128,
+      "name": "Promise",
+      "language": "JavaScript",
+      "category": "Structures",
+      "description": "Objet asynchrone",
+      "syntax": "new Promise((resolve, reject) => {})",
+      "example": "const p = new Promise((res, rej) => res(42));"
+    },
+    {
+      "id": 129,
+      "name": "async await",
+      "language": "JavaScript",
+      "category": "Structures",
+      "description": "Syntaxe asynchrone",
+      "syntax": "async function() {\n  await promise\n}",
+      "example": "async function fetch() {\n  const data = await fetchData();\n}"
+    },
+    {
+      "id": 130,
+      "name": "fetch",
+      "language": "JavaScript",
+      "category": "Fonctions",
+      "description": "Faire une requête HTTP",
+      "syntax": "fetch(resource, options)",
+      "example": "fetch('api.com/data').then(r => r.json())"
+    },
+    {
+      "id": 131,
+      "name": "std::cout",
+      "language": "C++",
+      "category": "Fonctions",
+      "description": "Afficher à la console",
+      "syntax": "std::cout << value << std::endl;",
+      "example": "std::cout << \"Hello World\" << std::endl;"
+    },
+    {
+      "id": 132,
+      "name": "std::cin",
+      "language": "C++",
+      "category": "Fonctions",
+      "description": "Lire depuis la console",
+      "syntax": "std::cin >> variable;",
+      "example": "int x;\nstd::cin >> x;"
+    },
+    {
+      "id": 133,
+      "name": "std::string",
+      "language": "C++",
+      "category": "Types",
+      "description": "Chaîne de caractères C++",
+      "syntax": "std::string variable = \"text\";",
+      "example": "std::string name = \"Alice\";"
+    },
+    {
+      "id": 134,
+      "name": "std::vector",
+      "language": "C++",
+      "category": "Types",
+      "description": "Tableau dynamique",
+      "syntax": "std::vector<type> name;",
+      "example": "std::vector<int> nums = {1, 2, 3};"
+    },
+    {
+      "id": 135,
+      "name": "std::map",
+      "language": "C++",
+      "category": "Types",
+      "description": "Table de hachage ordonnée",
+      "syntax": "std::map<key, value> name;",
+      "example": "std::map<std::string, int> m;"
+    },
+    {
+      "id": 136,
+      "name": "std::set",
+      "language": "C++",
+      "category": "Types",
+      "description": "Ensemble sans doublons",
+      "syntax": "std::set<type> name;",
+      "example": "std::set<int> nums = {1, 2, 3};"
+    },
+    {
+      "id": 137,
+      "name": "std::sort",
+      "language": "C++",
+      "category": "Fonctions",
+      "description": "Trier un tableau",
+      "syntax": "std::sort(begin, end);",
+      "example": "std::sort(vec.begin(), vec.end());"
+    },
+    {
+      "id": 138,
+      "name": "std::find",
+      "language": "C++",
+      "category": "Fonctions",
+      "description": "Trouver un élément",
+      "syntax": "std::find(begin, end, value);",
+      "example": "auto it = std::find(vec.begin(), vec.end(), 5);"
+    },
+    {
+      "id": 139,
+      "name": "std::count",
+      "language": "C++",
+      "category": "Fonctions",
+      "description": "Compter les occurrences",
+      "syntax": "std::count(begin, end, value);",
+      "example": "int cnt = std::count(vec.begin(), vec.end(), 5);"
+    },
+    {
+      "id": 140,
+      "name": "std::accumulate",
+      "language": "C++",
+      "category": "Fonctions",
+      "description": "Somme des éléments",
+      "syntax": "std::accumulate(begin, end, init);",
+      "example": "int sum = std::accumulate(vec.begin(), vec.end(), 0);"
+    },
+    {
+      "id": 141,
+      "name": "pointer",
+      "language": "C++",
+      "category": "Types",
+      "description": "Pointeur vers une adresse",
+      "syntax": "type* ptr = &variable;",
+      "example": "int x = 10;\nint* ptr = &x;"
+    },
+    {
+      "id": 142,
+      "name": "reference",
+      "language": "C++",
+      "category": "Types",
+      "description": "Référence à une variable",
+      "syntax": "type& ref = variable;",
+      "example": "int x = 10;\nint& ref = x;"
+    },
+    {
+      "id": 143,
+      "name": "new",
+      "language": "C++",
+      "category": "Fonctions",
+      "description": "Allouer en mémoire",
+      "syntax": "type* ptr = new type();",
+      "example": "int* ptr = new int(42);"
+    },
+    {
+      "id": 144,
+      "name": "delete",
+      "language": "C++",
+      "category": "Fonctions",
+      "description": "Libérer la mémoire",
+      "syntax": "delete ptr;",
+      "example": "delete ptr;\nptr = nullptr;"
+    },
+    {
+      "id": 145,
+      "name": "const",
+      "language": "C++",
+      "category": "Types",
+      "description": "Constante immuable",
+      "syntax": "const type variable = value;",
+      "example": "const int PI = 3.14;"
+    },
+    {
+      "id": 146,
+      "name": "static",
+      "language": "C++",
+      "category": "Types",
+      "description": "Variable statique",
+      "syntax": "static type variable;",
+      "example": "static int counter = 0;"
+    },
+    {
+      "id": 147,
+      "name": "inline",
+      "language": "C++",
+      "category": "Structures",
+      "description": "Inliner la fonction",
+      "syntax": "inline return_type func() { }",
+      "example": "inline int add(int a, int b) { return a + b; }"
+    },
+    {
+      "id": 148,
+      "name": "virtual",
+      "language": "C++",
+      "category": "Structures",
+      "description": "Fonction virtuelle",
+      "syntax": "virtual return_type func();",
+      "example": "virtual void display();"
+    },
+    {
+      "id": 149,
+      "name": "override",
+      "language": "C++",
+      "category": "Structures",
+      "description": "Surcharger une méthode",
+      "syntax": "return_type func() override;",
+      "example": "void display() override;"
+    },
+    {
+      "id": 150,
+      "name": "else if",
+      "language": "C++",
+      "category": "Conditions",
+      "description": "Condition alternative",
+      "syntax": "else if (condition) { }",
+      "example": "if (x > 0) {\n} else if (x < 0) {\n} else {"
+    },
+    {
+      "id": 6,
+      "name": "for",
+      "language": "Python",
+      "category": "Boucles",
+      "description": "Boucle pour itérer",
+      "syntax": "for item in list:\n    # code",
+      "example": "for i in range(5):\n    print(i)"
+    },
+    {
+      "id": 7,
+      "name": "for",
+      "language": "JavaScript",
+      "category": "Boucles",
+      "description": "Boucle pour itérer",
+      "syntax": "for (let i = 0; i < 10; i++) { }",
+      "example": "for (let i = 0; i < 5; i++) {\n    console.log(i);\n}"
+    },
+    {
+      "id": 8,
+      "name": "for",
+      "language": "C++",
+      "category": "Boucles",
+      "description": "Boucle pour itérer",
+      "syntax": "for (int i = 0; i < 10; i++) { }",
+      "example": "for (int i = 0; i < 5; i++) {\n    std::cout << i << std::endl;\n}"
+    },
+    {
+      "id": 9,
+      "name": "for",
+      "language": "C#",
+      "category": "Boucles",
+      "description": "Boucle pour itérer",
+      "syntax": "for (int i = 0; i < 10; i++) { }",
+      "example": "for (int i = 0; i < 5; i++) {\n    Console.WriteLine(i);\n}"
+    },
+    {
+      "id": 10,
+      "name": "for",
+      "language": "Lua",
+      "category": "Boucles",
+      "description": "Boucle pour itérer",
+      "syntax": "for i = 1, 10 do\n    -- code\nend",
+      "example": "for i = 1, 5 do\n    print(i)\nend"
+    },
+    {
+      "id": 11,
+      "name": "if",
+      "language": "Python",
+      "category": "Conditions",
+      "description": "Instruction conditionnelle",
+      "syntax": "if condition:\n    # code",
+      "example": "if age >= 18:\n    print('Adulte')"
+    },
+    {
+      "id": 12,
+      "name": "if",
+      "language": "JavaScript",
+      "category": "Conditions",
+      "description": "Instruction conditionnelle",
+      "syntax": "if (condition) { }",
+      "example": "if (age >= 18) {\n    console.log('Adulte');\n}"
+    },
+    {
+      "id": 13,
+      "name": "if",
+      "language": "C++",
+      "category": "Conditions",
+      "description": "Instruction conditionnelle",
+      "syntax": "if (condition) { }",
+      "example": "if (age >= 18) {\n    std::cout << \"Adulte\";\n}"
+    },
+    {
+      "id": 14,
+      "name": "function",
+      "language": "Python",
+      "category": "Fonctions",
+      "description": "Déclarer une fonction",
+      "syntax": "def function_name(parameters):\n    return value",
+      "example": "def greet(name):\n    return f'Bonjour {name}'"
+    },
+    {
+      "id": 15,
+      "name": "function",
+      "language": "JavaScript",
+      "category": "Fonctions",
+      "description": "Déclarer une fonction",
+      "syntax": "function name(parameters) { return value; }",
+      "example": "function greet(name) {\n    return `Bonjour ${name}`;\n}"
+    },
+    {
+      "id": 16,
+      "name": "function",
+      "language": "C++",
+      "category": "Fonctions",
+      "description": "Déclarer une fonction",
+      "syntax": "return_type function_name(parameters) { }",
+      "example": "std::string greet(std::string name) {\n    return \"Bonjour \" + name;\n}"
+    },
+    {
+      "id": 17,
+      "name": "void",
+      "language": "C++",
+      "category": "Types",
+      "description": "Type de retour pour une fonction sans retour",
+      "syntax": "void function_name() { }",
+      "example": "void display() {\n    std::cout << \"Hello\";\n}"
+    },
+    {
+      "id": 18,
+      "name": "void",
+      "language": "C#",
+      "category": "Types",
+      "description": "Type de retour pour une fonction sans retour",
+      "syntax": "void MethodName() { }",
+      "example": "void Display() {\n    Console.WriteLine(\"Hello\");\n}"
+    },
+    {
+      "id": 19,
+      "name": "void",
+      "language": "C",
+      "category": "Types",
+      "description": "Type de retour pour une fonction sans retour",
+      "syntax": "void function_name() { }",
+      "example": "void display() {\n    printf(\"Hello\");\n}"
+    },
+    {
+      "id": 20,
+      "name": "int",
+      "language": "C++",
+      "category": "Types",
+      "description": "Type entier 32-bit",
+      "syntax": "int variable = 42;",
+      "example": "int age = 25;"
+    },
+    {
+      "id": 21,
+      "name": "int",
+      "language": "C#",
+      "category": "Types",
+      "description": "Type entier 32-bit",
+      "syntax": "int variable = 42;",
+      "example": "int age = 25;"
+    },
+    {
+      "id": 22,
+      "name": "int",
+      "language": "C",
+      "category": "Types",
+      "description": "Type entier",
+      "syntax": "int variable = 42;",
+      "example": "int age = 25;"
+    },
+    {
+      "id": 23,
+      "name": "string",
+      "language": "Python",
+      "category": "Types",
+      "description": "Type chaîne de caractères",
+      "syntax": "variable = \"texte\"",
+      "example": "name = \"Alice\""
+    },
+    {
+      "id": 24,
+      "name": "string",
+      "language": "JavaScript",
+      "category": "Types",
+      "description": "Type chaîne de caractères",
+      "syntax": "let variable = \"texte\";",
+      "example": "let name = \"Alice\";"
+    },
+    {
+      "id": 25,
+      "name": "string",
+      "language": "C#",
+      "category": "Types",
+      "description": "Type chaîne de caractères",
+      "syntax": "string variable = \"texte\";",
+      "example": "string name = \"Alice\";"
+    },
+    {
+      "id": 26,
+      "name": "while",
+      "language": "Python",
+      "category": "Boucles",
+      "description": "Boucle tant que",
+      "syntax": "while condition:\n    # code",
+      "example": "while x < 10:\n    x += 1"
+    },
+    {
+      "id": 27,
+      "name": "while",
+      "language": "JavaScript",
+      "category": "Boucles",
+      "description": "Boucle tant que",
+      "syntax": "while (condition) { }",
+      "example": "while (x < 10) {\n    x++;\n}"
+    },
+    {
+      "id": 28,
+      "name": "while",
+      "language": "C++",
+      "category": "Boucles",
+      "description": "Boucle tant que",
+      "syntax": "while (condition) { }",
+      "example": "while (x < 10) {\n    x++;\n}"
+    },
+    {
+      "id": 29,
+      "name": "class",
+      "language": "Python",
+      "category": "Structures",
+      "description": "Définir une classe",
+      "syntax": "class ClassName:\n    def __init__(self):\n        pass",
+      "example": "class Person:\n    def __init__(self, name):\n        self.name = name"
+    },
+    {
+      "id": 30,
+      "name": "class",
+      "language": "C++",
+      "category": "Structures",
+      "description": "Définir une classe",
+      "syntax": "class ClassName { };",
+      "example": "class Person {\n    std::string name;\n};"
+    },
+    {
+      "id": 31,
+      "name": "class",
+      "language": "C#",
+      "category": "Structures",
+      "description": "Définir une classe",
+      "syntax": "class ClassName { }",
+      "example": "class Person {\n    public string Name { get; set; }\n}"
+    },
+    {
+      "id": 32,
+      "name": "struct",
+      "language": "C++",
+      "category": "Structures",
+      "description": "Définir une structure",
+      "syntax": "struct StructName { };",
+      "example": "struct Point {\n    int x, y;\n};"
+    },
+    {
+      "id": 33,
+      "name": "struct",
+      "language": "C#",
+      "category": "Structures",
+      "description": "Définir une structure",
+      "syntax": "struct StructName { }",
+      "example": "struct Point {\n    public int X, Y;\n}"
+    },
+    {
+      "id": 34,
+      "name": "struct",
+      "language": "C",
+      "category": "Structures",
+      "description": "Définir une structure",
+      "syntax": "struct StructName { };",
+      "example": "struct Point {\n    int x, y;\n};"
+    },
+    {
+      "id": 35,
+      "name": "array",
+      "language": "Python",
+      "category": "Types",
+      "description": "Liste/tableau Python",
+      "syntax": "list_name = [element1, element2]",
+      "example": "numbers = [1, 2, 3, 4, 5]"
+    },
+    {
+      "id": 36,
+      "name": "array",
+      "language": "JavaScript",
+      "category": "Types",
+      "description": "Tableau JavaScript",
+      "syntax": "let arr = [element1, element2];",
+      "example": "let numbers = [1, 2, 3, 4, 5];"
+    },
+    {
+      "id": 37,
+      "name": "array",
+      "language": "C++",
+      "category": "Types",
+      "description": "Tableau C++",
+      "syntax": "int arr[size];",
+      "example": "int numbers[5] = {1, 2, 3, 4, 5};"
+    },
+    {
+      "id": 38,
+      "name": "array",
+      "language": "C#",
+      "category": "Types",
+      "description": "Tableau C#",
+      "syntax": "Type[] arr = new Type[size];",
+      "example": "int[] numbers = new int[5] {1, 2, 3, 4, 5};"
+    },
+    {
+      "id": 39,
+      "name": "dictionary",
+      "language": "Python",
+      "category": "Types",
+      "description": "Dictionnaire/Table de hachage Python",
+      "syntax": "dict_name = {key: value}",
+      "example": "person = {'name': 'Alice', 'age': 25}"
+    },
+    {
+      "id": 40,
+      "name": "object",
+      "language": "JavaScript",
+      "category": "Types",
+      "description": "Objet JavaScript",
+      "syntax": "let obj = {key: value};",
+      "example": "let person = {name: 'Alice', age: 25};"
+    },
+    {
+      "id": 41,
+      "name": "lambda",
+      "language": "Python",
+      "category": "Fonctions",
+      "description": "Fonction anonyme/lambda",
+      "syntax": "lambda arguments: expression",
+      "example": "square = lambda x: x ** 2"
+    },
+    {
+      "id": 42,
+      "name": "lambda",
+      "language": "JavaScript",
+      "category": "Fonctions",
+      "description": "Fonction fléchée (arrow function)",
+      "syntax": "const name = (params) => { };",
+      "example": "const square = (x) => x ** 2;"
+    },
+    {
+      "id": 43,
+      "name": "lambda",
+      "language": "C++",
+      "category": "Fonctions",
+      "description": "Expression lambda",
+      "syntax": "[](params) { }",
+      "example": "auto square = [](int x) { return x * x; };"
+    },
+    {
+      "id": 44,
+      "name": "print",
+      "language": "Python",
+      "category": "Fonctions",
+      "description": "Afficher du texte à la console",
+      "syntax": "print(value)",
+      "example": "print('Bonjour le monde')"
+    },
+    {
+      "id": 45,
+      "name": "print",
+      "language": "Lua",
+      "category": "Fonctions",
+      "description": "Afficher du texte à la console",
+      "syntax": "print(value)",
+      "example": "print('Bonjour le monde')"
+    },
+    {
+      "id": 46,
+      "name": "console.log",
+      "language": "JavaScript",
+      "category": "Fonctions",
+      "description": "Afficher du texte à la console",
+      "syntax": "console.log(value);",
+      "example": "console.log('Bonjour le monde');"
+    },
+    {
+      "id": 47,
+      "name": "cout",
+      "language": "C++",
+      "category": "Fonctions",
+      "description": "Afficher du texte (Output stream)",
+      "syntax": "std::cout << value;",
+      "example": "std::cout << \"Bonjour le monde\" << std::endl;"
+    },
+    {
+      "id": 48,
+      "name": "WriteLine",
+      "language": "C#",
+      "category": "Fonctions",
+      "description": "Afficher du texte à la console",
+      "syntax": "Console.WriteLine(value);",
+      "example": "Console.WriteLine(\"Bonjour le monde\");"
+    },
+    {
+      "id": 49,
+      "name": "printf",
+      "language": "C",
+      "category": "Fonctions",
+      "description": "Afficher du texte formaté",
+      "syntax": "printf(format, arguments);",
+      "example": "printf(\"Bonjour %s\\n\", \"monde\");"
+    },
+    {
+      "id": 50,
+      "name": "switch",
+      "language": "C++",
+      "category": "Conditions",
+      "description": "Instruction conditionnelle multi-cas",
+      "syntax": "switch (value) {\n    case x: break;\n}",
+      "example": "switch (day) {\n    case 1: std::cout << \"Lundi\"; break;\n    default: break;\n}"
+    },
+    {
+      "id": 151,
+      "name": "continue",
+      "language": "C++",
+      "category": "Boucles",
+      "description": "Sauter à l'itération suivante",
+      "syntax": "continue;",
+      "example": "for (int i = 0; i < 10; i++) {\n    if (i == 5) continue;\n    std::cout << i;\n}"
+    },
+    {
+      "id": 152,
+      "name": "break",
+      "language": "C++",
+      "category": "Boucles",
+      "description": "Sortir de la boucle",
+      "syntax": "break;",
+      "example": "for (int i = 0; i < 10; i++) {\n    if (i == 5) break;\n}"
+    },
+    {
+      "id": 153,
+      "name": "return",
+      "language": "C++",
+      "category": "Fonctions",
+      "description": "Retourner une valeur",
+      "syntax": "return value;",
+      "example": "int add(int a, int b) {\n    return a + b;\n}"
+    },
+    {
+      "id": 154,
+      "name": "namespace",
+      "language": "C++",
+      "category": "Structures",
+      "description": "Organiser le code",
+      "syntax": "namespace name { }",
+      "example": "namespace Math {\n    void display() { }\n}"
+    },
+    {
+      "id": 155,
+      "name": "template",
+      "language": "C++",
+      "category": "Structures",
+      "description": "Programmation générique",
+      "syntax": "template<typename T>\ntype function(T param) { }",
+      "example": "template<typename T>\nT add(T a, T b) { return a + b; }"
+    },
+    {
+      "id": 156,
+      "name": "try catch",
+      "language": "C++",
+      "category": "Conditions",
+      "description": "Gestion des exceptions",
+      "syntax": "try {\n} catch (exception& e) { }",
+      "example": "try {\n    throw std::runtime_error(\"Error\");\n} catch (std::exception& e) { }"
+    },
+    {
+      "id": 157,
+      "name": "throw",
+      "language": "C++",
+      "category": "Conditions",
+      "description": "Lever une exception",
+      "syntax": "throw exception;",
+      "example": "throw std::invalid_argument(\"Invalid value\");"
+    },
+    {
+      "id": 158,
+      "name": "string",
+      "language": "C#",
+      "category": "Types",
+      "description": "Chaîne de caractères C#",
+      "syntax": "string variable = \"text\";",
+      "example": "string name = \"Alice\";"
+    },
+    {
+      "id": 159,
+      "name": "List",
+      "language": "C#",
+      "category": "Types",
+      "description": "Liste générique",
+      "syntax": "List<type> list = new List<type>();",
+      "example": "List<int> nums = new List<int> { 1, 2, 3 };"
+    },
+    {
+      "id": 160,
+      "name": "Dictionary",
+      "language": "C#",
+      "category": "Types",
+      "description": "Dictionnaire C#",
+      "syntax": "Dictionary<key, value> dict = new Dictionary<key, value>();",
+      "example": "Dictionary<string, int> d = new Dictionary<string, int>();"
+    },
+    {
+      "id": 161,
+      "name": "LINQ",
+      "language": "C#",
+      "category": "Fonctions",
+      "description": "Language Integrated Query",
+      "syntax": "var result = list.Where(x => condition).Select(x => x.prop);",
+      "example": "var evens = nums.Where(x => x % 2 == 0).ToList();"
+    },
+    {
+      "id": 162,
+      "name": "async",
+      "language": "C#",
+      "category": "Structures",
+      "description": "Programmation asynchrone",
+      "syntax": "async Task<T> MethodName() { }",
+      "example": "async Task<int> FetchData() {\n    return await Task.FromResult(42);\n}"
+    },
+    {
+      "id": 163,
+      "name": "await",
+      "language": "C#",
+      "category": "Fonctions",
+      "description": "Attendre une tâche",
+      "syntax": "await task;",
+      "example": "int result = await FetchData();"
+    },
+    {
+      "id": 164,
+      "name": "using",
+      "language": "C#",
+      "category": "Structures",
+      "description": "Déclarator d'utilisation",
+      "syntax": "using (resource) { }",
+      "example": "using (SqlConnection conn = new SqlConnection(str)) {\n    conn.Open();\n}"
+    },
+    {
+      "id": 165,
+      "name": "property",
+      "language": "C#",
+      "category": "Structures",
+      "description": "Propriété avec get/set",
+      "syntax": "public type Prop { get; set; }",
+      "example": "public string Name { get; set; }"
+    },
+    {
+      "id": 166,
+      "name": "interface",
+      "language": "C#",
+      "category": "Structures",
+      "description": "Interface de contrat",
+      "syntax": "interface IName { }",
+      "example": "interface IAnimal {\n    void Speak();\n}"
+    },
+    {
+      "id": 167,
+      "name": "abstract",
+      "language": "C#",
+      "category": "Structures",
+      "description": "Classe abstraite",
+      "syntax": "abstract class Name { }",
+      "example": "abstract class Animal {\n    public abstract void Speak();\n}"
+    },
+    {
+      "id": 168,
+      "name": "delegate",
+      "language": "C#",
+      "category": "Structures",
+      "description": "Pointeur de fonction",
+      "syntax": "delegate void DelegateName();",
+      "example": "delegate void MathOperation(int a, int b);"
+    },
+    {
+      "id": 169,
+      "name": "event",
+      "language": "C#",
+      "category": "Structures",
+      "description": "Événement C#",
+      "syntax": "public event EventHandler EventName;",
+      "example": "public event EventHandler OnClick;"
+    },
+    {
+      "id": 170,
+      "name": "printf",
+      "language": "C",
+      "category": "Fonctions",
+      "description": "Afficher du texte formaté",
+      "syntax": "printf(format, arguments);",
+      "example": "printf(\"Hello %s\\n\", \"World\");"
+    },
+    {
+      "id": 171,
+      "name": "scanf",
+      "language": "C",
+      "category": "Fonctions",
+      "description": "Lire depuis la console",
+      "syntax": "scanf(format, &variable);",
+      "example": "int x;\nscanf(\"%d\", &x);"
+    },
+    {
+      "id": 172,
+      "name": "malloc",
+      "language": "C",
+      "category": "Fonctions",
+      "description": "Allouer de la mémoire",
+      "syntax": "ptr = (type*)malloc(size);",
+      "example": "int* arr = (int*)malloc(10 * sizeof(int));"
+    },
+    {
+      "id": 173,
+      "name": "free",
+      "language": "C",
+      "category": "Fonctions",
+      "description": "Libérer la mémoire",
+      "syntax": "free(ptr);",
+      "example": "free(arr);\narr = NULL;"
+    },
+    {
+      "id": 174,
+      "name": "memset",
+      "language": "C",
+      "category": "Fonctions",
+      "description": "Remplir la mémoire",
+      "syntax": "memset(ptr, value, size);",
+      "example": "memset(arr, 0, 10 * sizeof(int));"
+    },
+    {
+      "id": 175,
+      "name": "memcpy",
+      "language": "C",
+      "category": "Fonctions",
+      "description": "Copier la mémoire",
+      "syntax": "memcpy(dest, src, size);",
+      "example": "memcpy(dest, src, 10 * sizeof(int));"
+    },
+    {
+      "id": 176,
+      "name": "strlen",
+      "language": "C",
+      "category": "Fonctions",
+      "description": "Longueur d'une chaîne",
+      "syntax": "strlen(string)",
+      "example": "strlen(\"hello\")  // 5"
+    },
+    {
+      "id": 177,
+      "name": "strcpy",
+      "language": "C",
+      "category": "Fonctions",
+      "description": "Copier une chaîne",
+      "syntax": "strcpy(dest, src);",
+      "example": "strcpy(dest, \"hello\");"
+    },
+    {
+      "id": 178,
+      "name": "strcat",
+      "language": "C",
+      "category": "Fonctions",
+      "description": "Concaténer des chaînes",
+      "syntax": "strcat(dest, src);",
+      "example": "strcat(str1, str2);"
+    },
+    {
+      "id": 179,
+      "name": "strcmp",
+      "language": "C",
+      "category": "Fonctions",
+      "description": "Comparer des chaînes",
+      "syntax": "strcmp(str1, str2)",
+      "example": "if (strcmp(str1, str2) == 0) { }"
+    },
+    {
+      "id": 180,
+      "name": "typedef",
+      "language": "C",
+      "category": "Types",
+      "description": "Créer un alias de type",
+      "syntax": "typedef type newName;",
+      "example": "typedef unsigned int uint;"
+    },
+    {
+      "id": 181,
+      "name": "enum",
+      "language": "C",
+      "category": "Types",
+      "description": "Énumération",
+      "syntax": "enum name { CONST1, CONST2 };",
+      "example": "enum Color { RED, GREEN, BLUE };"
+    },
+    {
+      "id": 182,
+      "name": "union",
+      "language": "C",
+      "category": "Types",
+      "description": "Union partage la mémoire",
+      "syntax": "union name { type field1; type field2; };",
+      "example": "union Data {\n    int i;\n    float f;\n};"
+    },
+    {
+      "id": 183,
+      "name": "pointer",
+      "language": "C",
+      "category": "Types",
+      "description": "Pointeur vers une adresse",
+      "syntax": "type* ptr = &variable;",
+      "example": "int x = 10;\nint* ptr = &x;"
+    },
+    {
+      "id": 184,
+      "name": "array",
+      "language": "C",
+      "category": "Types",
+      "description": "Tableau statique",
+      "syntax": "type name[size];",
+      "example": "int arr[10];"
+    },
+    {
+      "id": 185,
+      "name": "include",
+      "language": "C",
+      "category": "Structures",
+      "description": "Inclure une librairie",
+      "syntax": "#include <library>",
+      "example": "#include <stdio.h>\n#include \"myfile.h\""
+    },
+    {
+      "id": 186,
+      "name": "define",
+      "language": "C",
+      "category": "Structures",
+      "description": "Constante de préprocesseur",
+      "syntax": "#define NAME value",
+      "example": "#define PI 3.14159"
+    },
+    {
+      "id": 187,
+      "name": "ifdef",
+      "language": "C",
+      "category": "Conditions",
+      "description": "Compilation conditionnelle",
+      "syntax": "#ifdef NAME\n#endif",
+      "example": "#ifdef DEBUG\nprintf(\"Debug mode\");\n#endif"
+    },
+    {
+      "id": 188,
+      "name": "local",
+      "language": "Lua",
+      "category": "Variables",
+      "description": "Déclarer une variable locale",
+      "syntax": "local variable = value",
+      "example": "local x = 10"
+    },
+    {
+      "id": 189,
+      "name": "global",
+      "language": "Lua",
+      "category": "Variables",
+      "description": "Variable globale",
+      "syntax": "variable = value",
+      "example": "x = 10  -- variable globale"
+    },
+    {
+      "id": 190,
+      "name": "table",
+      "language": "Lua",
+      "category": "Types",
+      "description": "Table Lua (dictionnaire/liste)",
+      "syntax": "local t = { key = value }",
+      "example": "local person = { name = \"Alice\", age = 25 }"
+    },
+    {
+      "id": 191,
+      "name": "function",
+      "language": "Lua",
+      "category": "Fonctions",
+      "description": "Déclarer une fonction",
+      "syntax": "function name(params)\n    return value\nend",
+      "example": "function add(a, b)\n    return a + b\nend"
+    },
+    {
+      "id": 192,
+      "name": "if then end",
+      "language": "Lua",
+      "category": "Conditions",
+      "description": "Instruction conditionnelle",
+      "syntax": "if condition then\n    -- code\nend",
+      "example": "if x > 0 then\n    print('Positif')\nend"
+    },
+    {
+      "id": 193,
+      "name": "for end",
+      "language": "Lua",
+      "category": "Boucles",
+      "description": "Boucle numérée",
+      "syntax": "for i = 1, 10 do\n    -- code\nend",
+      "example": "for i = 1, 5 do\n    print(i)\nend"
+    },
+    {
+      "id": 194,
+      "name": "while end",
+      "language": "Lua",
+      "category": "Boucles",
+      "description": "Boucle tant que",
+      "syntax": "while condition do\n    -- code\nend",
+      "example": "while x < 10 do\n    x = x + 1\nend"
+    },
+    {
+      "id": 195,
+      "name": "repeat until",
+      "language": "Lua",
+      "category": "Boucles",
+      "description": "Boucle jusqu'à",
+      "syntax": "repeat\n    -- code\nuntil condition",
+      "example": "repeat\n    x = x + 1\nuntil x >= 10"
+    },
+    {
+      "id": 196,
+      "name": "string.len",
+      "language": "Lua",
+      "category": "Fonctions",
+      "description": "Longueur d'une chaîne",
+      "syntax": "string.len(str)",
+      "example": "string.len(\"hello\")  -- 5"
+    },
+    {
+      "id": 197,
+      "name": "table.insert",
+      "language": "Lua",
+      "category": "Fonctions",
+      "description": "Insérer dans une table",
+      "syntax": "table.insert(table, value)",
+      "example": "table.insert(t, 42)"
+    },
+    {
+      "id": 198,
+      "name": "table.remove",
+      "language": "Lua",
+      "category": "Fonctions",
+      "description": "Retirer d'une table",
+      "syntax": "table.remove(table, index)",
+      "example": "table.remove(t, 1)"
+    },
+    {
+      "id": 199,
+      "name": "pairs",
+      "language": "Lua",
+      "category": "Fonctions",
+      "description": "Itérer sur paires clé-valeur",
+      "syntax": "for k, v in pairs(table) do\n    -- code\nend",
+      "example": "for k, v in pairs(t) do\n    print(k, v)\nend"
+    },
+    {
+      "id": 200,
+      "name": "ipairs",
+      "language": "Lua",
+      "category": "Fonctions",
+      "description": "Itérer avec index",
+      "syntax": "for i, v in ipairs(table) do\n    -- code\nend",
+      "example": "for i, v in ipairs(t) do\n    print(i, v)\nend"
+    },
+    {
+      "id": 201,
+      "name": "type",
+      "language": "Lua",
+      "category": "Fonctions",
+      "description": "Type d'une valeur",
+      "syntax": "type(value)",
+      "example": "type(42)  -- 'number'\ntype('hi')  -- 'string'"
+    },
+    {
+      "id": 202,
+      "name": "tostring",
+      "language": "Lua",
+      "category": "Fonctions",
+      "description": "Convertir en chaîne",
+      "syntax": "tostring(value)",
+      "example": "tostring(42)  -- '42'"
+    },
+    {
+      "id": 203,
+      "name": "tonumber",
+      "language": "Lua",
+      "category": "Fonctions",
+      "description": "Convertir en nombre",
+      "syntax": "tonumber(value)",
+      "example": "tonumber('42')  -- 42"
+    },
+    {
+      "id": 204,
+      "name": "math.floor",
+      "language": "Lua",
+      "category": "Fonctions",
+      "description": "Arrondir vers le bas",
+      "syntax": "math.floor(number)",
+      "example": "math.floor(4.9)  -- 4"
+    },
+    {
+      "id": 205,
+      "name": "math.ceil",
+      "language": "Lua",
+      "category": "Fonctions",
+      "description": "Arrondir vers le haut",
+      "syntax": "math.ceil(number)",
+      "example": "math.ceil(4.1)  -- 5"
+    },
+    {
+      "id": 206,
+      "name": "math.random",
+      "language": "Lua",
+      "category": "Fonctions",
+      "description": "Nombre aléatoire",
+      "syntax": "math.random()",
+      "example": "math.random()  -- 0.123456789"
+    },
+    {
+      "id": 207,
+      "name": "let",
+      "language": "F#",
+      "category": "Variables",
+      "description": "Lier une valeur immuable",
+      "syntax": "let name = value",
+      "example": "let x = 10"
+    },
+    {
+      "id": 208,
+      "name": "let mutable",
+      "language": "F#",
+      "category": "Variables",
+      "description": "Variable mutable",
+      "syntax": "let mutable name = value",
+      "example": "let mutable x = 10"
+    },
+    {
+      "id": 209,
+      "name": "function",
+      "language": "F#",
+      "category": "Fonctions",
+      "description": "Fonction F#",
+      "syntax": "let func param = result",
+      "example": "let add x y = x + y"
+    },
+    {
+      "id": 210,
+      "name": "if then else",
+      "language": "F#",
+      "category": "Conditions",
+      "description": "Condition",
+      "syntax": "if condition then value1 else value2",
+      "example": "if x > 0 then \"Positif\" else \"Négatif\""
+    },
+    {
+      "id": 211,
+      "name": "match with",
+      "language": "F#",
+      "category": "Conditions",
+      "description": "Appariement de motifs",
+      "syntax": "match value with\n| pattern -> result\n| _ -> default",
+      "example": "match x with\n| 1 -> \"Un\"\n| 2 -> \"Deux\"\n| _ -> \"Autre\""
+    },
+    {
+      "id": 212,
+      "name": "for do",
+      "language": "F#",
+      "category": "Boucles",
+      "description": "Boucle for",
+      "syntax": "for i in 1..10 do\n    // code",
+      "example": "for i in 1..5 do\n    printfn \"%d\" i"
+    },
+    {
+      "id": 213,
+      "name": "while do",
+      "language": "F#",
+      "category": "Boucles",
+      "description": "Boucle while",
+      "syntax": "while condition do\n    // code",
+      "example": "while x < 10 do\n    x <- x + 1"
+    },
+    {
+      "id": 214,
+      "name": "type",
+      "language": "F#",
+      "category": "Types",
+      "description": "Définir un type personnalisé",
+      "syntax": "type Name = Type1 | Type2",
+      "example": "type Color = Red | Green | Blue"
+    },
+    {
+      "id": 215,
+      "name": "record",
+      "language": "F#",
+      "category": "Structures",
+      "description": "Type enregistrement",
+      "syntax": "type Name = { field: type }",
+      "example": "type Person = { Name: string; Age: int }"
+    },
+    {
+      "id": 216,
+      "name": "List.map",
+      "language": "F#",
+      "category": "Fonctions",
+      "description": "Transformer une liste",
+      "syntax": "List.map func list",
+      "example": "List.map (fun x -> x * 2) [1; 2; 3]"
+    },
+    {
+      "id": 217,
+      "name": "List.filter",
+      "language": "F#",
+      "category": "Fonctions",
+      "description": "Filtrer une liste",
+      "syntax": "List.filter predicate list",
+      "example": "List.filter (fun x -> x > 2) [1; 2; 3; 4; 5]"
+    },
+    {
+      "id": 218,
+      "name": "printfn",
+      "language": "F#",
+      "category": "Fonctions",
+      "description": "Afficher à la console",
+      "syntax": "printfn format value",
+      "example": "printfn \"Hello %s\" \"World\""
+    },
+    {
+      "id": 219,
+      "name": "sprintf",
+      "language": "F#",
+      "category": "Fonctions",
+      "description": "Formater une chaîne",
+      "syntax": "sprintf format value",
+      "example": "sprintf \"Hello %s\" \"World\""
+    },
+    {
+      "id": 220,
+      "name": "module",
+      "language": "F#",
+      "category": "Structures",
+      "description": "Module F#",
+      "syntax": "module Name =\n    // code",
+      "example": "module Math =\n    let add x y = x + y"
+    },
+    {
+      "id": 221,
+      "name": "for in",
+      "language": "JavaScript",
+      "category": "Boucles",
+      "description": "Itérer sur les clés",
+      "syntax": "for (key in object) { }",
+      "example": "for (let key in obj) {\n    console.log(key, obj[key]);\n}"
+    },
+    {
+      "id": 222,
+      "name": "for of",
+      "language": "JavaScript",
+      "category": "Boucles",
+      "description": "Itérer sur les valeurs",
+      "syntax": "for (value of iterable) { }",
+      "example": "for (let val of [1, 2, 3]) {\n    console.log(val);\n}"
+    },
+    {
+      "id": 223,
+      "name": "spread",
+      "language": "JavaScript",
+      "category": "Fonctions",
+      "description": "Opérateur spread",
+      "syntax": "...array ou ...object",
+      "example": "const arr = [1, 2, 3];\nconst copy = [...arr];\nconst obj2 = {...obj1};"
+    },
+    {
+      "id": 224,
+      "name": "destructuring",
+      "language": "JavaScript",
+      "category": "Variables",
+      "description": "Déstructuration",
+      "syntax": "const {prop} = object",
+      "example": "const {name, age} = person;\nconst [a, b] = array;"
+    },
+    {
+      "id": 225,
+      "name": "class",
+      "language": "JavaScript",
+      "category": "Structures",
+      "description": "Classe JavaScript",
+      "syntax": "class Name {\n    constructor() {}\n}",
+      "example": "class Animal {\n    constructor(name) {\n        this.name = name;\n    }\n}"
+    },
+    {
+      "id": 226,
+      "name": "extends",
+      "language": "JavaScript",
+      "category": "Structures",
+      "description": "Héritage de classe",
+      "syntax": "class Child extends Parent { }",
+      "example": "class Dog extends Animal {\n    bark() { console.log('Woof'); }\n}"
+    },
+    {
+      "id": 227,
+      "name": "super",
+      "language": "JavaScript",
+      "category": "Structures",
+      "description": "Accéder au parent",
+      "syntax": "super.method()",
+      "example": "super.constructor(name);"
+    },
+    {
+      "id": 228,
+      "name": "this",
+      "language": "JavaScript",
+      "category": "Variables",
+      "description": "Référence au contexte",
+      "syntax": "this.property",
+      "example": "this.name = \"value\";"
+    },
+    {
+      "id": 229,
+      "name": "try catch finally",
+      "language": "JavaScript",
+      "category": "Conditions",
+      "description": "Gestion des erreurs",
+      "syntax": "try {\n} catch (error) {\n} finally { }",
+      "example": "try {\n    throw new Error('Oops');\n} catch (e) {\n    console.log(e.message);\n}"
+    },
+    {
+      "id": 230,
+      "name": "throw",
+      "language": "JavaScript",
+      "category": "Conditions",
+      "description": "Lever une erreur",
+      "syntax": "throw error;",
+      "example": "throw new Error('Something went wrong');"
+    }
+  ]
+}
